@@ -1,0 +1,278 @@
+/* Global Style */
+
+/* Set default margins and padding to 0px
+* and define a container class which will
+* be used to center content on the page
+*/
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Header Style */
+
+/* Define style for header section */
+header{
+    margin: 0;
+    padding: 33px 0px;
+    background-color: #35424A;
+    color: white;
+    border-bottom: deepskyblue 3px solid;
+}
+/* Set pixel to deepskyblue */
+#pixel{
+    color:deepskyblue ;
+}
+
+/* Define style for header h1 */
+header h1{
+    float: left;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Define style for header nav */
+header nav{
+    float: right;
+    padding-top: 10px;
+}
+
+/* Define style for list items */
+li{
+    display: inline;
+    padding-right: 25px;
+}
+
+/* Define style for links */
+li a{
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Set the current link to aqua */
+#current a{
+    color: aqua;
+}
+
+/* Change link color to deepskyblue on hover */
+a:hover{
+    color: deepskyblue;
+}
+
+/* Showcase Style */
+
+/* Define style for showcase section */
+.showcase {
+    height: 400px;
+    text-align: center;
+    color: white;
+    background-image: url(images/Reinhard\ vs\ Volcanica\(Aldeberan\).png);
+    background-size: cover;
+    background-position: center;
+}
+/* Define style for showcase h1 */
+.showcase h1{
+    padding: 40px 0px 32px 0px;
+    font-size: 60px;
+}
+
+/* Define style for showcase p */
+.showcase p{
+    font-size: 20px;
+}
+
+/* Newsletter Style */
+
+/* Define style for newsletter section */
+.newsletter{
+    color: white;
+    background-color: #35424A;
+    padding: 30px;
+}
+
+/* Define style for newsletter p */
+.newsletter p{
+    float: left;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Define style for form */
+form{
+    float: right;
+}
+
+/* Define style for input */
+input{
+    width: 250px;
+    border: 0px;
+    padding: 10px 0px;
+}
+
+/* Define style for newsletter button */
+.newsletter button{
+    border: 0px;
+    padding: 10px;
+    color: white;
+    background: deepskyblue;
+}
+
+/* Boxes Style */
+
+/* Define style for boxes section */
+.boxes{
+    color: black;
+    padding: 40px 90px;
+}
+
+/* Define style for box */
+.box{
+    float: left;
+    text-align: center;
+    width: 30%;
+    padding: 10px;
+}
+
+/* Define style for box img */
+.box img{
+    width: 200px;
+}
+
+/* Footer Style */
+
+/* Define style for footer section */
+footer{
+    text-align: center;
+    background-color: deepskyblue;
+    color: white;
+    height: 40px;
+    padding: 10px;
+}
+
+/* About Style */
+
+/* Define style for about section */
+.main-col{
+    background:#f4f4f4;
+    height: 360px;
+}
+
+/* Define style for about */
+.about{
+    float: left;
+    width: 60%;
+    padding: 20px 0px;
+}
+
+/* Define style for about h3 */
+.about h3{
+    padding: 10px 0px;
+    font-size: 20px;
+}
+
+/* Define style for about p */
+.about p{
+    font-size: 17px;
+}
+
+/* Define style for whatwedo */
+.whatwedo{
+    color: white;
+    float: right;
+    background-color: #35424a;
+    margin-top: 20px;
+    height: 190px;
+    width: 250px;
+    padding: 45px 40px;
+}
+
+/* Define style for whatwedo p */
+.whatwedo p{
+    font-size: 17px;
+}
+
+/* Services Style */
+
+/* Define style for services section */
+.main-service{
+    background:#f4f4f4;
+}
+
+/* Define style for service */
+.service{
+    height: 150px 50px;
+    width: 640px;
+    padding: 20px 10px;
+    background-color: rgb(213, 213, 213);
+    border: black 1px solid;
+    margin: 5px 0px;
+}
+
+/* Define style for service-collection */
+.service-collection{
+    margin: 10px;
+    float: left;
+}
+
+/* Define style for service-collection h2 */
+.service-collection h2{
+    font-size: 22px;
+    /* padding-top: 30px; */
+    padding: 30px 0px 10px;
+}
+
+/* Define style for service h3 */
+.service h3{
+    padding: 10px 0px;
+
+}
+
+/* Define style for service p */
+.service p{
+    padding: 5px 0px;
+    font-size: 17px;
+}
+
+/* Define style for getalife */
+.getalife{
+    color: white;
+    float: right;
+    background-color:#35424A;
+    margin-top: 15px;
+    height: 300px;
+    width: 300px;
+    padding: 20px 10px;
+}
+
+/* Define style for getalife h3 */
+.getalife h3{
+    padding: 10px;
+    font-size: 20px ;
+}
+
+/* Define style for getalife p */
+.getalife p{
+    font-size: 16px;
+    padding: 5px 0px;
+}
+
+/* Define style for getalife input */
+.getalife input{
+    width: 300px;
+}
+
+/* Define style for getalife button */
+.getalife button{
+    border: 0px;
+    padding: 10px 15px;
+    color: white;
+    background-color: deepskyblue;
+
+}
+
